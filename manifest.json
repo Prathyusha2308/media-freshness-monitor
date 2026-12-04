@@ -1,0 +1,5 @@
+{
+  "plays":{"upstream":[],"max_age_hours":4,"partitions":{"2026-01-02":"2026-01-02T06:00:00+00:00"}},
+  "catalog":{"upstream":[],"max_age_hours":4,"partitions":{}},
+  "daily_engagement":{"upstream":["plays","catalog"],"max_age_hours":4,"partitions":{"2026-01-02":"2026-01-02T11:00:00+00:00"}}
+}
