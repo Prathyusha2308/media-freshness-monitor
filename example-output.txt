@@ -1,0 +1,21 @@
+{
+  "catalog": {
+    "state": "missing",
+    "causes": [
+      "catalog"
+    ]
+  },
+  "plays": {
+    "state": "stale",
+    "causes": [
+      "plays"
+    ]
+  },
+  "daily_engagement": {
+    "state": "fresh",
+    "causes": [
+      "catalog",
+      "plays"
+    ]
+  }
+}
